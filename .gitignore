@@ -98,7 +98,5 @@ build/
 # Temporary files
 tmp/
 temp/
-.env
 .env.example
-.env.local
-.env.production
+config.bat
